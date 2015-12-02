@@ -1,6 +1,6 @@
 Welcome to the Quantum Fog wiki!
 
-**abbreviations**
+**Abbreviations**
 
 QFog = Quantum Fog
 QB nets = Quantum Bayesian Nets
@@ -8,7 +8,7 @@ CB nets = Classical Bayesian Nets
 
 **Issues Tab**
 
-The Issues part of the repo will be used to post bugs and feature requests, but also to post general questions and opinions about QFog.
+The Issues part of the repo will be used to post bugs and feature requests, but also to post general questions and opinions about QFog. Please add the appropriate label tags to your comment.
 
 **Getting started**
 
