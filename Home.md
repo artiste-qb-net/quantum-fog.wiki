@@ -10,7 +10,7 @@ CB nets = Classical Bayesian Nets
 
 **Issues Tab**
 
-The Issues part of this repo will be used to post bugs and feature requests, but also to post general questions and opinions about QFog. Please add the appropriate label tags to your comment. Think of this Wiki as a modern version of a FAQ and of the Issues part a modern version of a usegroup.
+The Issues part of this repo will be used to post bugs and feature requests, but also to post general questions and opinions about QFog. Please add the appropriate label tags to your comment. Think of this Wiki as a modern version of a FAQ and of the Issues part as a modern version of a usegroup.
 
 **Getting started**
 
