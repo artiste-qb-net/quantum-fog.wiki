@@ -1,9 +1,11 @@
-Welcome to the Quantum Fog wiki!
+#Welcome to the Quantum Fog wiki!#
 
 **Abbreviations**
 
 QFog = Quantum Fog
+
 QB nets = Quantum Bayesian Nets
+
 CB nets = Classical Bayesian Nets
 
 **Issues Tab**
@@ -14,5 +16,5 @@ The Issues part of the repo will be used to post bugs and feature requests, but 
 
 Good intro to Python: *Introducing Python*, by Bill Lubanovic
 
-Good software to use in combination with GitHub: TortoiseGit (only for Windows)
+Good software to use in combination with GitHub: *TortoiseGit* (only for Windows)
 
