@@ -19,3 +19,8 @@ Good intro to Python: *Introducing Python*, by Bill Lubanovic
 Good software to use in combination with GitHub: *TortoiseGit* (only for Windows)
 
 Good free Python IDE: PyCharm by JetBrains
+
+**References**
+
+1.The join tree algo used by QFog is the one described in the following very detailed and clear, cookbook paper: _Inference in Belief Networks, A Procedural Guide_, by C Huang and A. Darwiche (1996)
+http://www.ar-tiste.com/Huang-Darwiche1996.pdf
