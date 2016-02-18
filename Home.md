@@ -18,3 +18,4 @@ Good intro to Python: *Introducing Python*, by Bill Lubanovic
 
 Good software to use in combination with GitHub: *TortoiseGit* (only for Windows)
 
+Good free Python IDE: PyCharm by JetBrains
